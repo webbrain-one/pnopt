@@ -1,3 +1,5 @@
+
+
 # PNOPT: Proximal Newton OPTimizer
 
 PNOPT (pronounced pee-en-opt) is a MATLAB package that uses proximal Newton-type methods to minimize composite functions. For details, please refer to [Lee et al. (2014)](http://arxiv.org/abs/1206.1623).
@@ -38,7 +40,7 @@ Smooth and nonsmooth functions must satisfy these conventions:
 
 * `smoothF(x)` should return the function value and gradient at `x`, i.e. `[ fx, gradx ] = smoothF(x)`,
 * `nonsmoothF(x)` should return function value at `x`, i.e. `f_x = nonsmoothF(x)`,
-* `nonsmoothF(x,t)` should return the proximal point `y` and the function value at `y`, i.e. `[ f_y, y ] = nonsmoothF(x,t )`.
+* `nonsmoothF(x,t)` should return the proximal point `y` and the function value at `y`, i.e. `[ f_y, y ] = nonsmoothF(x,t)`.
 
 PNOPT is compatible with the function generators included with TFOCS that accept vector arguments so users can use these generators to create commonly used smooth and nonsmooth functions. Please refer to section 3 of the [TFOCS user guide](https://github.com/cvxr/TFOCS/raw/master/userguide.pdf) for details.
 
